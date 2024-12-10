@@ -25,7 +25,7 @@ Token을 World에 추가하며, 토끼가 Token을 주울 경우 발동
 - OutOfBounds: 맵 범위를 벗어날 경우 사망
 - Exiting: 토끼가 도착점에 도달
 
-## 함수
+## 함수 (메소드)
 - behave: 토끼를 이동시킴
 - checkTriggered: 토끼의 상황에 따라 현재 Behavior가 동작할지 안할지 여부 설정
 
